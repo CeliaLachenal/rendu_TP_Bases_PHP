@@ -1,0 +1,52 @@
+footer{
+  background-color: #9E92C8;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+ /*  position: absolute;
+  bottom: 0;
+  left: 0; */
+
+  
+}
+footer nav{
+  /* background-color: deeppink; */
+  width: 60%;
+  align-items: center;
+ 
+  
+}
+
+footer nav>ul{
+  /* background-color: rgb(45, 7, 235); */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+   
+}
+
+footer nav>ul>li{
+  /* background-color: aquamarine; */
+  padding: 5px 3px;
+  margin: 5px;
+}
+
+footer a{
+  color: #353531;
+}
+
+#logoFooter{
+  /* background-color: teal; */
+  width: 30%;
+  display:flex ;
+  justify-content: center;
+  
+}
+
+
+#logoFooter a img{
+  width: 100px;
+  /* background-color: blue; */
+
+}

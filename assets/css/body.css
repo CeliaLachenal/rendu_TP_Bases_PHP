@@ -1,0 +1,51 @@
+body {
+  /*   width: 100vw;
+  height: 100vh; */
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+
+h1{
+  text-align: center;
+  margin: 40px 0;
+  font-family:"Silkscreen", sans-serif;
+  font-size: 40px;
+  color: #353531;
+}
+
+
+
+
+
+
+button{
+  position: relative;
+  overflow: hidden;
+  width: 15rem;
+  height: 3.5rem;
+  border-radius: 0.8rem;
+  border: none;
+  font-family: "Silkscreen", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  z-index: 1;
+  background-color: #fff;
+  box-shadow:
+    6px 6px 12px #5b4b95,
+    -6px -6px 12px #f8f6ff;
+  cursor: pointer;
+}
+
+button:hover::before {
+  position: relative;
+  z-index: 1;
+}
+
+button:hover {
+  background-color: #5b4b95;
+  background-image: linear-gradient(to right, #fff 0%, #8b7dbe 100%);
+  transition: ease 0.475s;
+}

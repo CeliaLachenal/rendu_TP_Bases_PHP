@@ -1,0 +1,35 @@
+<?php
+//j'inclue la connexion à la base de donnée (l'objet pdo est stocké dans ma variable $base)
+/* require_once 'connection.php'; */
+/* include ('admin.php'); */
+?>
+
+<section class="getAllProducts">
+<?php
+require 'models/articlesModel.php';
+$products = getAllProduct();
+
+foreach ($products as $product) {
+    echo '<div class="card">';
+    echo '<div class="photoContainer">
+        <img src="data:image/jpeg;base64,' . base64_encode($product['productImg']) . '" />
+      </div>';
+    echo '<h2>' . htmlspecialchars($product['productTitle']) . '</h2>';
+
+
+    echo '<div class="descAnPriceContainer">';  
+    echo '<h3>Description</h3>';
+    echo '<p class="description">' . htmlspecialchars($product['ProductDescription']) . '</p>';
+    echo '<p class="price">' . 'Prix : ' . htmlspecialchars($product['productPrice']) . ' €</p>';
+    echo '</div>';
+
+    echo '<div class="buttonAadToCart">'; 
+    echo '<button class="addToCart" type="button">Ajouter au panier</button>';
+    echo '</div>';
+    
+    echo '</div>';
+}
+?>
+
+  </div>
+</section> 

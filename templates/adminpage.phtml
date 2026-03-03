@@ -1,0 +1,73 @@
+
+<?php 
+  /* include( "header.phtml"); 
+  include ('controllers/admin.php');
+  include ('models/articlesModel.php');
+  include ('controllers/admin.php');
+
+  session_start();
+
+  //je vérifie si l'utilisateur est connecté : si il ne l'est pas  je le redirige sur la page login.php
+  //Après la redirection j'ajoute exit afin de stopper le reste du script
+  if (!isset($_SESSION['user'])) {
+    header('Location: login.php');
+    exit;
+  }
+
+  //require_once me permet d'inclure les fonctions de mon CRUD
+  require_once 'models/articlesModel.php';
+
+  
+  //Traitement du formulaire :
+    if($_SERVER['REQUEST_METHOD'] === 'POST'){
+      //je dois convertir mon image en données binaires avec file_get_contents pour qu'elle soit comprise et traitées comme il faut
+      $image = file_get_contents($_FILES['name']['tmp_name']);
+      $title = $_POST['title'];
+      $description = $_POST['description'];
+      $price = $_POST['price'];
+
+      //j'appelle ma fonction addProduct définie dans le fichier articlesModel.php
+      addProduct($image, $title, $description, $price);
+
+      //je redirige pour eviter de soumettre de nouveau le formulaire si on refresh la page
+      header('Location: admin.php');
+      exit;
+    }
+  
+  ?>
+
+
+
+<section>
+  <h1>Gestion de la boutique de PHP</h1>
+  <h2>Ajouter un article</h2>
+  <form action="registration.php" method="post" class="formLoginRegist">
+    <!-- <input type='hidden' name='???' value='achanger' -->
+    <dl>
+      <div class="infosArticle">
+        <dt><label for='image'>Image de l'article</label></dt>
+        <dd><input type='file' name='name' required></dd>
+
+        <dt><label for='title'>Titre de l'article</label></dt>
+        <dd><input type='text' name='title' required></dd>
+
+        <dt><label for='description'>Description de l'article</label></dt>
+        <dd><textarea name='description' required></textarea></dd>
+
+        <dt><label for='price'>Prix de l'article</label></dt>
+        <dd><input type='text' name='price' required></dd>
+      </div>
+    </dl>
+
+    <button type="submit" class="buttonRegis">Ajouter</button>
+
+  </form>
+
+  <h2>Liste des articles</h2>
+
+</section>
+
+<div><?php echo (getAllProduct());?></div>
+
+<footer><?php include("footer.phtml"); ?></footer>
+ */

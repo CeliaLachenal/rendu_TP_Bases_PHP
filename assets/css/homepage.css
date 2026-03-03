@@ -1,0 +1,20 @@
+
+main {
+  /* background-color: #a8ee05; */
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  color: #353531;
+}
+
+
+.articles{
+  /* background-color: brown; */
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  
+}

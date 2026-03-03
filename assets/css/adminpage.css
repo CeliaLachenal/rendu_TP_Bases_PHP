@@ -1,0 +1,84 @@
+h2 {
+ 
+  font-size: 24px;
+  color: #5B4B95;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  margin: 40px 0;
+}
+
+h3 {
+  
+  font-size: 20px;
+  color: #4B3E7A;
+  font-family: "Poppins", sans-serif;
+}
+
+.updateForm, .addForm{
+  background-color: #CFC9E4;
+  width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+  margin-bottom: 80px;
+  box-shadow: 7px 7px 11px -2px rgba(91, 75, 149, 0.39);
+  border-radius: 10px;
+}
+
+dt{
+  width: auto;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #8b7dbe; 
+  margin-bottom: 10px;
+}
+
+dl{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+}
+
+
+dd{
+  width: 100%;
+  margin:0;
+}
+
+
+textarea{
+  width: 20rem;
+  min-height: 10rem;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+
+.infosArticle{
+  margin: auto; 
+}
+
+
+.updateButton, .deleteButton{
+  margin: 10px 15px 60px 15px;
+}
+
+
+#buttonDeleteForm, #buttonUpdateForm{
+  background-color:none;
+  border: none;
+  box-shadow: none;
+  width: auto;
+  max-height: auto;
+  margin: none;
+  padding: none;
+}
+
+.updateOrDeleteProducts{
+  display: flex;
+  flex-wrap: wrap;
+}
